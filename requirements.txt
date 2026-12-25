@@ -46,7 +46,7 @@ docopt==0.6.2
     # via
     #   coveralls
     #   pydap
-docutils==0.18.1
+docutils==0.23.1
     # via
     #   m2r2
     #   sphinx
