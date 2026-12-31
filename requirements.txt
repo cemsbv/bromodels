@@ -172,7 +172,7 @@ pooch==1.8.2
     # via
     #   pyvista
     #   xarray
-prompt-toolkit==3.0.47
+prompt-toolkit==3.0.53
     # via ipython
 ptyprocess==0.7.0
     # via pexpect
